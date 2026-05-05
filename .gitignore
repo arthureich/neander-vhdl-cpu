@@ -1,0 +1,11 @@
+﻿.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
+work-obj*.cf
+*.vcd
+*.ghw
+sklearn-env/
+**/__pycache__/

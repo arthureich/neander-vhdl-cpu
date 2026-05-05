@@ -1,0 +1,81 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Fri Mar 21 06:35:05 2025
+[*]
+[dumpfile] "/home/arthur/NEANDER/tb_neander.ghw"
+[dumpfile_mtime] "Thu Mar 20 17:43:55 2025"
+[dumpfile_size] 250748
+[savefile] "/home/arthur/NEANDER/tb_NEANDER.gtkw"
+[timestart] 0
+[size] 1296 704
+[pos] -1 -1
+*-27.872183 240000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_neander.
+[treeopen] top.tb_neander.u_neander.
+[treeopen] top.tb_neander.u_neander.u_ctrl.
+[treeopen] top.tb_neander.u_neander.u_ctrl.u_reg.
+[treeopen] top.tb_neander.u_neander.u_ula.u_flags.u_reg0.u_reg.
+[treeopen] top.tb_neander.u_neander.u_ula.u_ula.
+[sst_width] 233
+[signals_width] 223
+[sst_expanded] 1
+[sst_vpaned_height] 180
+@28
+top.tb_neander.u_neander.clock
+top.tb_neander.u_neander.clear
+@200
+-CONTADOR
+@28
+#{top.tb_neander.u_neander.u_ctrl.u_cu.counter[2:0]} top.tb_neander.u_neander.u_ctrl.u_cu.counter[2] top.tb_neander.u_neander.u_ctrl.u_cu.counter[1] top.tb_neander.u_neander.u_ctrl.u_cu.counter[0]
+@200
+-SINAIS
+@22
+#{top.tb_neander.u_neander.barr_ctrl[10:0]} top.tb_neander.u_neander.barr_ctrl[10] top.tb_neander.u_neander.barr_ctrl[9] top.tb_neander.u_neander.barr_ctrl[8] top.tb_neander.u_neander.barr_ctrl[7] top.tb_neander.u_neander.barr_ctrl[6] top.tb_neander.u_neander.barr_ctrl[5] top.tb_neander.u_neander.barr_ctrl[4] top.tb_neander.u_neander.barr_ctrl[3] top.tb_neander.u_neander.barr_ctrl[2] top.tb_neander.u_neander.barr_ctrl[1] top.tb_neander.u_neander.barr_ctrl[0]
+@28
+#{top.tb_neander.u_neander.flags2uc[1:0]} top.tb_neander.u_neander.flags2uc[1] top.tb_neander.u_neander.flags2uc[0]
+@200
+-INSTRUCAO
+@22
+#{top.tb_neander.u_neander.u_ctrl.u_dec.instr[10:0]} top.tb_neander.u_neander.u_ctrl.u_dec.instr[10] top.tb_neander.u_neander.u_ctrl.u_dec.instr[9] top.tb_neander.u_neander.u_ctrl.u_dec.instr[8] top.tb_neander.u_neander.u_ctrl.u_dec.instr[7] top.tb_neander.u_neander.u_ctrl.u_dec.instr[6] top.tb_neander.u_neander.u_ctrl.u_dec.instr[5] top.tb_neander.u_neander.u_ctrl.u_dec.instr[4] top.tb_neander.u_neander.u_ctrl.u_dec.instr[3] top.tb_neander.u_neander.u_ctrl.u_dec.instr[2] top.tb_neander.u_neander.u_ctrl.u_dec.instr[1] top.tb_neander.u_neander.u_ctrl.u_dec.instr[0]
+#{top.tb_neander.u_neander.barr_data_instr[7:0]} top.tb_neander.u_neander.barr_data_instr[7] top.tb_neander.u_neander.barr_data_instr[6] top.tb_neander.u_neander.barr_data_instr[5] top.tb_neander.u_neander.barr_data_instr[4] top.tb_neander.u_neander.barr_data_instr[3] top.tb_neander.u_neander.barr_data_instr[2] top.tb_neander.u_neander.barr_data_instr[1] top.tb_neander.u_neander.barr_data_instr[0]
+@200
+-ULA
+@28
+#{top.tb_neander.u_neander.u_ula.u_ula.ula_op[2:0]} top.tb_neander.u_neander.u_ula.u_ula.ula_op[2] top.tb_neander.u_neander.u_ula.u_ula.ula_op[1] top.tb_neander.u_neander.u_ula.u_ula.ula_op[0]
+@22
+#{top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[7:0]} top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[7] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[6] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[5] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[4] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[3] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[2] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[1] top.tb_neander.u_neander.u_ula.u_ula.y_ulalu[0]
+#{top.tb_neander.u_neander.u_ula.s_ac2ula[7:0]} top.tb_neander.u_neander.u_ula.s_ac2ula[7] top.tb_neander.u_neander.u_ula.s_ac2ula[6] top.tb_neander.u_neander.u_ula.s_ac2ula[5] top.tb_neander.u_neander.u_ula.s_ac2ula[4] top.tb_neander.u_neander.u_ula.s_ac2ula[3] top.tb_neander.u_neander.u_ula.s_ac2ula[2] top.tb_neander.u_neander.u_ula.s_ac2ula[1] top.tb_neander.u_neander.u_ula.s_ac2ula[0]
+@28
+top.tb_neander.u_neander.u_ula.u_acumulador.nrw_ac
+top.tb_neander.u_neander.u_ula.mem_rw
+@200
+-MEMORIA
+@28
+top.tb_neander.u_neander.u_memoria.mem_rw
+top.tb_neander.u_neander.u_memoria.rdm_rw
+top.tb_neander.u_neander.u_memoria.rem_rw
+@22
+#{top.tb_neander.u_neander.u_memoria.s_rem2mem[7:0]} top.tb_neander.u_neander.u_memoria.s_rem2mem[7] top.tb_neander.u_neander.u_memoria.s_rem2mem[6] top.tb_neander.u_neander.u_memoria.s_rem2mem[5] top.tb_neander.u_neander.u_memoria.s_rem2mem[4] top.tb_neander.u_neander.u_memoria.s_rem2mem[3] top.tb_neander.u_neander.u_memoria.s_rem2mem[2] top.tb_neander.u_neander.u_memoria.s_rem2mem[1] top.tb_neander.u_neander.u_memoria.s_rem2mem[0]
+#{top.tb_neander.u_neander.u_memoria.barr2mux[7:0]} top.tb_neander.u_neander.u_memoria.barr2mux[7] top.tb_neander.u_neander.u_memoria.barr2mux[6] top.tb_neander.u_neander.u_memoria.barr2mux[5] top.tb_neander.u_neander.u_memoria.barr2mux[4] top.tb_neander.u_neander.u_memoria.barr2mux[3] top.tb_neander.u_neander.u_memoria.barr2mux[2] top.tb_neander.u_neander.u_memoria.barr2mux[1] top.tb_neander.u_neander.u_memoria.barr2mux[0]
+@28
+top.tb_neander.u_neander.u_memoria.barrpc
+@200
+-CONTROLE
+@28
+top.tb_neander.u_neander.u_pc.pc_rw
+top.tb_neander.u_neander.u_ctrl.u_reg.ri_rw
+@200
+-PC
+@22
+#{top.tb_neander.u_neander.u_pc.barr[7:0]} top.tb_neander.u_neander.u_pc.barr[7] top.tb_neander.u_neander.u_pc.barr[6] top.tb_neander.u_neander.u_pc.barr[5] top.tb_neander.u_neander.u_pc.barr[4] top.tb_neander.u_neander.u_pc.barr[3] top.tb_neander.u_neander.u_pc.barr[2] top.tb_neander.u_neander.u_pc.barr[1] top.tb_neander.u_neander.u_pc.barr[0]
+#{top.tb_neander.u_neander.u_pc.spcatual[7:0]} top.tb_neander.u_neander.u_pc.spcatual[7] top.tb_neander.u_neander.u_pc.spcatual[6] top.tb_neander.u_neander.u_pc.spcatual[5] top.tb_neander.u_neander.u_pc.spcatual[4] top.tb_neander.u_neander.u_pc.spcatual[3] top.tb_neander.u_neander.u_pc.spcatual[2] top.tb_neander.u_neander.u_pc.spcatual[1] top.tb_neander.u_neander.u_pc.spcatual[0]
+@23
+#{top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[7:0]} top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[7] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[6] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[5] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[4] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[3] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[2] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[1] top.tb_neander.u_neander.u_ctrl.u_reg.out_ri[0]
+@22
+#{top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][7:0]} top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][7] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][6] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][5] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][4] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][3] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][2] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][1] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[130][0]
+#{top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][7:0]} top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][7] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][6] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][5] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][4] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][3] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][2] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][1] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[129][0]
+#{top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][7:0]} top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][7] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][6] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][5] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][4] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][3] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][2] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][1] top.tb_neander.u_neander.u_memoria.u_as_ram.ram[128][0]
+#{top.tb_neander.u_neander.u_pc.endpc2mem[7:0]} top.tb_neander.u_neander.u_pc.endpc2mem[7] top.tb_neander.u_neander.u_pc.endpc2mem[6] top.tb_neander.u_neander.u_pc.endpc2mem[5] top.tb_neander.u_neander.u_pc.endpc2mem[4] top.tb_neander.u_neander.u_pc.endpc2mem[3] top.tb_neander.u_neander.u_pc.endpc2mem[2] top.tb_neander.u_neander.u_pc.endpc2mem[1] top.tb_neander.u_neander.u_pc.endpc2mem[0]
+[pattern_trace] 1
+[pattern_trace] 0
